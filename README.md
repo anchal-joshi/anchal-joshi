@@ -44,26 +44,22 @@ A platform connecting job seekers with employers for short-term and flexible wor
 
 **Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,django](https://skillicons.dev/icons?i=java,spring,python,django)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,spring,python,django](https://skillicons.dev/icons?i=java,spring,python,django)" /> \</p>
 
 **Frontend Development**
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react](https://skillicons.dev/icons?i=html,css,javascript,typescript,react)" />
 \</p>
 
 **Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,postman,linux](https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,postman,linux)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,postman,linux](https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,postman,linux)" /> \</p>
 
-**AI / Machine Learning & Data**
+**AI / Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" />
 \</p>
 
 ---
@@ -73,6 +69,15 @@ A platform connecting job seekers with employers for short-term and flexible wor
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=anchal-joshi&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=anchal-joshi\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anchal-joshi&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=anchal-joshi\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" /> \</p>
 
 \<p align="center">   \<img src="[https://streak-stats.demolab.com?user=anchal-joshi&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=anchal-joshi\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/anchal-joshi](https://linkedin.com/in/anchal-joshi)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/anchal-joshi](https://github.com/anchal-joshi)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+⭐ Thanks for visiting my profile!
+
 
 ---
 
